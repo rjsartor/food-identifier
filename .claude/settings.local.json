@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(VLM_PROVIDER=stub PORT=8788 timeout 5 npx tsx src/index.ts)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(vercel logs *)",
+      "Bash(mv /Users/randalsartor/food-identification-llm/api/'[[...slug]].ts' /Users/randalsartor/food-identification-llm/api/'[...slug].ts')",
+      "Bash(mv /Users/randalsartor/food-identification-llm/api/'[...slug].ts' /Users/randalsartor/food-identification-llm/api/'[[...slug]].ts')",
+      "Bash(curl -s -X POST https://food-identification-llm.vercel.app/api/verify -H \"Content-Type: multipart/form-data\" --max-time 15)",
+      "Bash(curl -s -X POST https://food-identification-llm.vercel.app/api/verify -F \"claim=not-json\" --max-time 15)",
+      "Bash(vercel --prod)"
+    ],
+    "additionalDirectories": [
+      "/Users/randalsartor/food-identification-llm/api"
+    ]
+  }
+}
